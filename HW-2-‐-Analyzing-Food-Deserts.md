@@ -58,3 +58,5 @@ Retirement_Dest | Retirement destination county indicator. 0=no 1=yes. Number of
 Persistent_Poverty | Classification of counties by level of poverty over three decades, where 1=persistent poverty county; 0=all other counties; a county was classified as persistent poverty if 20 percent or more of its residents were poor as measured by the 1980, 1990, and 2000 decennial censuses and the American Community Survey 5-year estimates for 2007-11. | Boolean
 Persistent_Related_Child_Poverty | Classification of counties by level of poverty over three decades, where 1=persistent related child poverty county; 0=all other counties; a county was classified as persistent related child poverty if 20 percent or more of related children under 18 years old were poor as measured by the 1980, 1990, and 2000 decennial censuses and the American Community Survey 5-year estimates for 2007-11. | Boolean
 
+## Extra Credit
+You can get up to 5 bonus points if you add unit tests to your "food_test.r" file. You must include more than one extra test to get at least 1 bonus point. Bonus points are allocated based on number and quality of tests added. The more thorough the better! 
