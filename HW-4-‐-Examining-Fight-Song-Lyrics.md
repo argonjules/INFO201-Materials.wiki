@@ -1,0 +1,3 @@
+In this assignment, you will be analyzing a raw text dataset and then creating an interactive shiny app to explore your analysis. You will be analyzing lyrics for college fight songs for 65 universities across the US to create something similar to what [538 created](https://projects.fivethirtyeight.com/college-fight-song-lyrics/) (note that your dataset will get slightly different numbers than what is reported in that article): 
+
+This homework is designed to test visualization and shiny skills. By the end of this assignment you should be able to do the following:
